@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Growesta Voice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-card: #1a1a24;
+            --accent-primary: #6366f1;
+            --accent-secondary: #818cf8;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: rgba(148, 163, 184, 0.1);
+            --gradient-1: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #d946ef 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.8;
+        }
+
+        .bg-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: 
+                radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99, 102, 241, 0.1) 0%, transparent 50%);
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: rgba(10, 10, 15, 0.9);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.5rem;
+            text-decoration: none;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            background: var(--gradient-1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            -webkit-text-fill-color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 8rem 2rem 4rem;
+        }
+
+        .page-header {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 1.5rem 0 0.75rem;
+            color: var(--accent-secondary);
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        ul, ol {
+            color: var(--text-secondary);
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-primary);
+            padding: 1.5rem;
+            border-radius: 0 12px 12px 0;
+            margin: 1.5rem 0;
+        }
+
+        .highlight-box h4 {
+            color: var(--accent-secondary);
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+        }
+
+        .google-section {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .google-section h3 {
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        .data-table th,
+        .data-table td {
+            text-align: left;
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .data-table th {
+            color: var(--text-primary);
+            font-weight: 600;
+            background: var(--bg-card);
+        }
+
+        .data-table td {
+            color: var(--text-secondary);
+        }
+
+        .contact-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-box h3 {
+            margin-top: 0;
+        }
+
+        .contact-box a {
+            color: var(--accent-secondary);
+            text-decoration: none;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border-color);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        footer a {
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .nav-links {
+                display: none;
+            }
+
+            .content {
+                padding: 6rem 1.5rem 3rem;
+            }
+
+            .page-header h1 {
+                font-size: 2rem;
+            }
+
+            .data-table {
+                font-size: 0.875rem;
+            }
+
+            .data-table th,
+            .data-table td {
+                padding: 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🎙️</div>
+            Growesta Voice
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <div class="page-header">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last updated: December 11, 2025</p>
+        </div>
+
+        <section class="section">
+            <h2>Introduction</h2>
+            <p>
+                Growesta ("we," "our," or "us") operates the Growesta Voice platform, a voice automation 
+                service for businesses. This Privacy Policy explains how we collect, use, disclose, and 
+                safeguard your information when you use our service.
+            </p>
+            <p>
+                We are committed to protecting your privacy and handling your data in an open and 
+                transparent manner. Please read this privacy policy carefully. If you do not agree 
+                with the terms of this privacy policy, please do not access the service.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Information We Collect</h2>
+            
+            <h3>Information You Provide</h3>
+            <ul>
+                <li><strong>Account Information:</strong> Name, email address, phone number, business name, and password when you register</li>
+                <li><strong>Business Information:</strong> Business type, services offered, operating hours, and other configuration data</li>
+                <li><strong>Payment Information:</strong> Billing address and payment details (processed securely by Stripe)</li>
+                <li><strong>Voice Bot Configuration:</strong> Custom prompts, greetings, and response templates you create</li>
+            </ul>
+
+            <h3>Information Collected Automatically</h3>
+            <ul>
+                <li><strong>Call Data:</strong> Call recordings, transcriptions, duration, timestamps, and phone numbers</li>
+                <li><strong>Usage Data:</strong> Features used, pages visited, and interactions with the platform</li>
+                <li><strong>Device Information:</strong> IP address, browser type, operating system, and device identifiers</li>
+                <li><strong>Cookies:</strong> Session cookies and analytics cookies to improve our service</li>
+            </ul>
+        </section>
+
+        <div class="google-section">
+            <h3>📅 Google Calendar Integration</h3>
+            <p>
+                When you connect your Google Calendar to Growesta Voice, we access the following data 
+                through Google's API:
+            </p>
+            
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Purpose</th>
+                        <th>Storage</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Calendar Events</td>
+                        <td>Check availability for appointment booking</td>
+                        <td>Not stored - read in real-time only</td>
+                    </tr>
+                    <tr>
+                        <td>Free/Busy Information</td>
+                        <td>Determine available time slots</td>
+                        <td>Cached temporarily (max 5 minutes)</td>
+                    </tr>
+                    <tr>
+                        <td>Calendar List</td>
+                        <td>Allow selection of which calendar to use</td>
+                        <td>Calendar ID stored in your account settings</td>
+                    </tr>
+                    <tr>
+                        <td>OAuth Tokens</td>
+                        <td>Maintain authorized connection</td>
+                        <td>Encrypted and stored securely</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="highlight-box">
+                <h4>Limited Use Disclosure</h4>
+                <p>
+                    Growesta Voice's use and transfer of information received from Google APIs adheres to the 
+                    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" style="color: var(--accent-secondary);">
+                    Google API Services User Data Policy</a>, including the Limited Use requirements.
+                </p>
+            </div>
+
+            <h4 style="color: var(--text-primary); margin-top: 1.5rem;">What We Do NOT Do:</h4>
+            <ul>
+                <li>We do NOT read, store, or access the content of your calendar events beyond checking availability</li>
+                <li>We do NOT share your Google Calendar data with any third parties</li>
+                <li>We do NOT use your calendar data for advertising or marketing purposes</li>
+                <li>We do NOT sell or monetize your calendar information in any way</li>
+            </ul>
+
+            <h4 style="color: var(--text-primary); margin-top: 1.5rem;">Revoking Access</h4>
+            <p>
+                You can disconnect Google Calendar at any time from your Growesta Voice dashboard settings. 
+                You can also revoke access directly from your 
+                <a href="https://myaccount.google.com/permissions" target="_blank" style="color: var(--accent-secondary);">
+                Google Account permissions page</a>.
+            </p>
+        </div>
+
+        <section class="section">
+            <h2>How We Use Your Information</h2>
+            <p>We use the collected information for the following purposes:</p>
+            <ul>
+                <li>Provide, operate, and maintain our voice bot services</li>
+                <li>Process appointments and manage your business calendar</li>
+                <li>Generate call transcriptions and analytics</li>
+                <li>Process payments and manage subscriptions</li>
+                <li>Send transactional emails and service notifications</li>
+                <li>Improve our platform and develop new features</li>
+                <li>Respond to customer support inquiries</li>
+                <li>Detect and prevent fraud or abuse</li>
+                <li>Comply with legal obligations</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Data Sharing and Disclosure</h2>
+            <p>We may share your information in the following circumstances:</p>
+            
+            <h3>Service Providers</h3>
+            <p>We use third-party services to operate our platform:</p>
+            <ul>
+                <li><strong>Twilio/Telnyx:</strong> Voice calling and SMS services</li>
+                <li><strong>Stripe:</strong> Payment processing</li>
+                <li><strong>Google:</strong> Calendar integration (with your explicit consent)</li>
+                <li><strong>Vercel/Render:</strong> Hosting infrastructure</li>
+            </ul>
+
+            <h3>Legal Requirements</h3>
+            <p>
+                We may disclose your information if required by law, court order, or government 
+                regulation, or if we believe disclosure is necessary to protect our rights or the 
+                safety of others.
+            </p>
+
+            <h3>Business Transfers</h3>
+            <p>
+                In the event of a merger, acquisition, or sale of assets, your information may be 
+                transferred as part of that transaction.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Data Security</h2>
+            <p>We implement robust security measures to protect your data:</p>
+            <ul>
+                <li>Encryption in transit (TLS/SSL) and at rest</li>
+                <li>Secure authentication with JWT tokens</li>
+                <li>Multi-tenant architecture with data isolation</li>
+                <li>Regular security audits and monitoring</li>
+                <li>Access controls and principle of least privilege</li>
+                <li>Secure backup and disaster recovery procedures</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Data Retention</h2>
+            <p>We retain your data for as long as your account is active or as needed to provide services:</p>
+            <ul>
+                <li><strong>Account data:</strong> Retained until account deletion</li>
+                <li><strong>Call recordings:</strong> Retained for 90 days by default (configurable)</li>
+                <li><strong>Transcriptions:</strong> Retained for 1 year</li>
+                <li><strong>Analytics data:</strong> Retained for 2 years</li>
+                <li><strong>Billing records:</strong> Retained for 7 years (legal requirement)</li>
+            </ul>
+            <p>You may request deletion of your data at any time by contacting us.</p>
+        </section>
+
+        <section class="section">
+            <h2>Your Rights</h2>
+            <p>Depending on your location, you may have the following rights:</p>
+            <ul>
+                <li><strong>Access:</strong> Request a copy of your personal data</li>
+                <li><strong>Correction:</strong> Request correction of inaccurate data</li>
+                <li><strong>Deletion:</strong> Request deletion of your data</li>
+                <li><strong>Portability:</strong> Receive your data in a portable format</li>
+                <li><strong>Objection:</strong> Object to certain processing activities</li>
+                <li><strong>Withdrawal:</strong> Withdraw consent at any time</li>
+            </ul>
+            <p>To exercise these rights, please contact us at the email below.</p>
+        </section>
+
+        <section class="section">
+            <h2>International Data Transfers</h2>
+            <p>
+                Your information may be transferred to and processed in countries other than your 
+                country of residence. We ensure appropriate safeguards are in place to protect your 
+                data in accordance with this privacy policy.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Children's Privacy</h2>
+            <p>
+                Our service is not intended for individuals under the age of 18. We do not knowingly 
+                collect personal information from children. If you become aware that a child has 
+                provided us with personal data, please contact us.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Changes to This Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time. We will notify you of any 
+                material changes by posting the new Privacy Policy on this page and updating the 
+                "Last updated" date. Your continued use of the service after changes constitutes 
+                acceptance of the updated policy.
+            </p>
+        </section>
+
+        <div class="contact-box">
+            <h3>Contact Us</h3>
+            <p>
+                If you have questions or concerns about this Privacy Policy or our data practices, 
+                please contact us:
+            </p>
+            <p>
+                <strong>Email:</strong> <a href="mailto:privacy@growesta.com">privacy@growesta.com</a><br>
+                <strong>Support:</strong> <a href="mailto:support@growesta.com">support@growesta.com</a><br>
+                <strong>Website:</strong> <a href="https://growesta.com">https://growesta.com</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Growesta. All rights reserved. | <a href="terms.html">Terms of Service</a> | <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+</body>
+</html>
+

@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Growesta Voice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #12121a;
+            --bg-card: #1a1a24;
+            --accent-primary: #6366f1;
+            --accent-secondary: #818cf8;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: rgba(148, 163, 184, 0.1);
+            --gradient-1: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #d946ef 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.8;
+        }
+
+        .bg-pattern {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: 
+                radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99, 102, 241, 0.1) 0%, transparent 50%);
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            background: rgba(10, 10, 15, 0.9);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.5rem;
+            text-decoration: none;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            background: var(--gradient-1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            -webkit-text-fill-color: white;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--text-primary);
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 8rem 2rem 4rem;
+        }
+
+        .page-header {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 1.5rem 0 0.75rem;
+            color: var(--accent-secondary);
+        }
+
+        p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        ul, ol {
+            color: var(--text-secondary);
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--accent-primary);
+            padding: 1.5rem;
+            border-radius: 0 12px 12px 0;
+            margin: 1.5rem 0;
+        }
+
+        .highlight-box h4 {
+            color: var(--accent-secondary);
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+        }
+
+        .warning-box {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            border-left: 4px solid #ef4444;
+            padding: 1.5rem;
+            border-radius: 0 12px 12px 0;
+            margin: 1.5rem 0;
+        }
+
+        .warning-box h4 {
+            color: #f87171;
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .warning-box p {
+            margin-bottom: 0;
+        }
+
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        .pricing-table th,
+        .pricing-table td {
+            text-align: left;
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .pricing-table th {
+            color: var(--text-primary);
+            font-weight: 600;
+            background: var(--bg-card);
+        }
+
+        .pricing-table td {
+            color: var(--text-secondary);
+        }
+
+        .toc {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .toc h3 {
+            margin-top: 0;
+            color: var(--text-primary);
+        }
+
+        .toc ol {
+            margin-bottom: 0;
+        }
+
+        .toc a {
+            color: var(--accent-secondary);
+            text-decoration: none;
+        }
+
+        .toc a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-box h3 {
+            margin-top: 0;
+        }
+
+        .contact-box a {
+            color: var(--accent-secondary);
+            text-decoration: none;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: var(--bg-secondary);
+            border-top: 1px solid var(--border-color);
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        footer a {
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .nav-links {
+                display: none;
+            }
+
+            .content {
+                padding: 6rem 1.5rem 3rem;
+            }
+
+            .page-header h1 {
+                font-size: 2rem;
+            }
+
+            .pricing-table {
+                font-size: 0.875rem;
+            }
+
+            .pricing-table th,
+            .pricing-table td {
+                padding: 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-pattern"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🎙️</div>
+            Growesta Voice
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <div class="page-header">
+            <h1>Terms of Service</h1>
+            <p class="last-updated">Last updated: December 11, 2025</p>
+        </div>
+
+        <div class="toc">
+            <h3>Table of Contents</h3>
+            <ol>
+                <li><a href="#acceptance">Acceptance of Terms</a></li>
+                <li><a href="#description">Service Description</a></li>
+                <li><a href="#accounts">User Accounts</a></li>
+                <li><a href="#subscriptions">Subscriptions and Payments</a></li>
+                <li><a href="#usage">Acceptable Use</a></li>
+                <li><a href="#integrations">Third-Party Integrations</a></li>
+                <li><a href="#intellectual-property">Intellectual Property</a></li>
+                <li><a href="#disclaimers">Disclaimers</a></li>
+                <li><a href="#liability">Limitation of Liability</a></li>
+                <li><a href="#termination">Termination</a></li>
+                <li><a href="#changes">Changes to Terms</a></li>
+                <li><a href="#contact">Contact Information</a></li>
+            </ol>
+        </div>
+
+        <section class="section" id="acceptance">
+            <h2>1. Acceptance of Terms</h2>
+            <p>
+                Welcome to Growesta Voice. By accessing or using our voice automation platform 
+                ("Service"), you agree to be bound by these Terms of Service ("Terms"). If you 
+                disagree with any part of these terms, you may not access the Service.
+            </p>
+            <p>
+                These Terms apply to all visitors, users, and others who access or use the Service. 
+                By using the Service, you also agree to our <a href="privacy.html" style="color: var(--accent-secondary);">Privacy Policy</a>.
+            </p>
+        </section>
+
+        <section class="section" id="description">
+            <h2>2. Service Description</h2>
+            <p>
+                Growesta Voice is a SaaS platform that provides voice bot automation for businesses. 
+                Our Service includes:
+            </p>
+            <ul>
+                <li>Automated voice bot systems for handling inbound and outbound calls</li>
+                <li>Appointment scheduling with calendar integration</li>
+                <li>Call transcription and analytics</li>
+                <li>Multi-tenant business management dashboard</li>
+                <li>Integration with third-party services (Google Calendar, Twilio, Stripe)</li>
+            </ul>
+            <p>
+                The Service is designed for small and medium-sized businesses including salons, 
+                clinics, restaurants, logistics companies, and HR teams.
+            </p>
+        </section>
+
+        <section class="section" id="accounts">
+            <h2>3. User Accounts</h2>
+            
+            <h3>Registration</h3>
+            <p>
+                To use the Service, you must register for an account. You agree to provide accurate, 
+                current, and complete information during registration and to update such information 
+                to keep it accurate, current, and complete.
+            </p>
+
+            <h3>Account Security</h3>
+            <p>
+                You are responsible for safeguarding the password that you use to access the Service 
+                and for any activities or actions under your password. You must notify us immediately 
+                upon becoming aware of any breach of security or unauthorized use of your account.
+            </p>
+
+            <h3>Account Eligibility</h3>
+            <ul>
+                <li>You must be at least 18 years old to use this Service</li>
+                <li>You must have the authority to bind your business to these Terms</li>
+                <li>You must not be prohibited from using the Service under applicable law</li>
+            </ul>
+        </section>
+
+        <section class="section" id="subscriptions">
+            <h2>4. Subscriptions and Payments</h2>
+            
+            <h3>Subscription Plans</h3>
+            <p>We offer the following subscription tiers:</p>
+            
+            <table class="pricing-table">
+                <thead>
+                    <tr>
+                        <th>Plan</th>
+                        <th>Price (MXN/month)</th>
+                        <th>Calls/Month</th>
+                        <th>Voice Bots</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Free</td>
+                        <td>$0</td>
+                        <td>100</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Basic</td>
+                        <td>$299</td>
+                        <td>500</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Professional</td>
+                        <td>$799</td>
+                        <td>2,000</td>
+                        <td>10</td>
+                    </tr>
+                    <tr>
+                        <td>Enterprise</td>
+                        <td>$1,999</td>
+                        <td>10,000</td>
+                        <td>50</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Billing</h3>
+            <ul>
+                <li>Subscriptions are billed monthly in advance</li>
+                <li>Payment is processed securely through Stripe</li>
+                <li>All fees are non-refundable unless otherwise stated</li>
+                <li>We reserve the right to change pricing with 30 days notice</li>
+            </ul>
+
+            <h3>Cancellation</h3>
+            <p>
+                You may cancel your subscription at any time through your account dashboard. 
+                Cancellation takes effect at the end of the current billing period. You will 
+                retain access to the Service until then.
+            </p>
+
+            <h3>Overages</h3>
+            <p>
+                If you exceed your monthly call limit, additional calls may be charged at 
+                overage rates or your service may be limited until the next billing cycle.
+            </p>
+        </section>
+
+        <section class="section" id="usage">
+            <h2>5. Acceptable Use</h2>
+            
+            <h3>You agree NOT to:</h3>
+            <ul>
+                <li>Use the Service for any unlawful purpose or in violation of any laws</li>
+                <li>Make harassing, threatening, or fraudulent calls</li>
+                <li>Impersonate any person or entity</li>
+                <li>Violate Do Not Call regulations or telemarketing laws</li>
+                <li>Use the Service to spam or send unsolicited messages</li>
+                <li>Attempt to gain unauthorized access to the Service or other accounts</li>
+                <li>Interfere with or disrupt the Service or servers</li>
+                <li>Reverse engineer, decompile, or disassemble the Service</li>
+                <li>Use the Service to collect data for competitive purposes</li>
+                <li>Resell or redistribute the Service without authorization</li>
+            </ul>
+
+            <div class="warning-box">
+                <h4>⚠️ Important Notice</h4>
+                <p>
+                    Violation of these terms may result in immediate suspension or termination 
+                    of your account without refund. We reserve the right to report illegal 
+                    activities to the appropriate authorities.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="integrations">
+            <h2>6. Third-Party Integrations</h2>
+            
+            <h3>Google Calendar Integration</h3>
+            <p>
+                Our Service integrates with Google Calendar to provide appointment scheduling 
+                functionality. By connecting your Google Calendar:
+            </p>
+            <ul>
+                <li>You authorize us to access your calendar data as described in our Privacy Policy</li>
+                <li>You confirm you have the right to connect the calendar(s) you choose</li>
+                <li>You understand that calendar functionality depends on Google's API availability</li>
+                <li>You agree to Google's Terms of Service for their calendar product</li>
+            </ul>
+
+            <div class="highlight-box">
+                <h4>Google API Services</h4>
+                <p>
+                    Our use of information received from Google APIs adheres to the 
+                    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" style="color: var(--accent-secondary);">
+                    Google API Services User Data Policy</a>, including the Limited Use requirements.
+                </p>
+            </div>
+
+            <h3>Other Third-Party Services</h3>
+            <p>
+                Our Service uses Twilio/Telnyx for telephony and Stripe for payments. Your use 
+                of these integrated services is also subject to their respective terms of service.
+            </p>
+        </section>
+
+        <section class="section" id="intellectual-property">
+            <h2>7. Intellectual Property</h2>
+            
+            <h3>Our Ownership</h3>
+            <p>
+                The Service and its original content (excluding content provided by users), 
+                features, and functionality are and will remain the exclusive property of 
+                Growesta and its licensors. The Service is protected by copyright, trademark, 
+                and other laws.
+            </p>
+
+            <h3>Your Content</h3>
+            <p>
+                You retain ownership of content you create or upload to the Service (voice bot 
+                configurations, prompts, business information). By using the Service, you grant 
+                us a license to use, store, and process this content solely to provide the Service.
+            </p>
+
+            <h3>Call Recordings</h3>
+            <p>
+                You are responsible for obtaining any required consent for call recordings in 
+                accordance with applicable laws. You own the recordings made through our Service, 
+                but grant us the right to process them for transcription and analytics purposes.
+            </p>
+        </section>
+
+        <section class="section" id="disclaimers">
+            <h2>8. Disclaimers</h2>
+            
+            <h3>Service Availability</h3>
+            <p>
+                The Service is provided "as is" and "as available" without warranties of any kind, 
+                either express or implied. We do not guarantee that the Service will be uninterrupted, 
+                secure, or error-free.
+            </p>
+
+            <h3>Accuracy</h3>
+            <p>
+                While we strive for accuracy in transcriptions and voice recognition, we cannot 
+                guarantee 100% accuracy. You should verify critical information independently.
+            </p>
+
+            <h3>Third-Party Services</h3>
+            <p>
+                We are not responsible for the availability or functionality of third-party 
+                services (Google Calendar, Twilio, etc.). Changes to these services may affect 
+                our Service functionality.
+            </p>
+        </section>
+
+        <section class="section" id="liability">
+            <h2>9. Limitation of Liability</h2>
+            <p>
+                To the maximum extent permitted by law, Growesta shall not be liable for any 
+                indirect, incidental, special, consequential, or punitive damages, including 
+                but not limited to:
+            </p>
+            <ul>
+                <li>Loss of profits, revenue, or business opportunities</li>
+                <li>Loss of data or business interruption</li>
+                <li>Damages arising from third-party services</li>
+                <li>Damages from unauthorized access to your account</li>
+            </ul>
+            <p>
+                Our total liability for any claims arising from or related to the Service shall 
+                not exceed the amount you paid us in the twelve (12) months preceding the claim.
+            </p>
+        </section>
+
+        <section class="section" id="termination">
+            <h2>10. Termination</h2>
+            
+            <h3>By You</h3>
+            <p>
+                You may terminate your account at any time by contacting us or through your 
+                account settings. Upon termination, your right to use the Service will 
+                immediately cease.
+            </p>
+
+            <h3>By Us</h3>
+            <p>
+                We may terminate or suspend your account immediately, without prior notice, if:
+            </p>
+            <ul>
+                <li>You breach these Terms</li>
+                <li>You engage in fraudulent or illegal activity</li>
+                <li>Your use poses a security risk to the Service or others</li>
+                <li>Required by law or regulatory authority</li>
+            </ul>
+
+            <h3>Effect of Termination</h3>
+            <p>
+                Upon termination, we will delete your account data in accordance with our 
+                data retention policies. Some information may be retained for legal or 
+                business purposes as described in our Privacy Policy.
+            </p>
+        </section>
+
+        <section class="section" id="changes">
+            <h2>11. Changes to Terms</h2>
+            <p>
+                We reserve the right to modify or replace these Terms at any time. If a revision 
+                is material, we will provide at least 30 days' notice prior to any new terms 
+                taking effect. What constitutes a material change will be determined at our 
+                sole discretion.
+            </p>
+            <p>
+                By continuing to access or use our Service after revisions become effective, 
+                you agree to be bound by the revised terms. If you do not agree to the new 
+                terms, please stop using the Service.
+            </p>
+        </section>
+
+        <section class="section" id="general">
+            <h2>12. General Provisions</h2>
+            
+            <h3>Governing Law</h3>
+            <p>
+                These Terms shall be governed by and construed in accordance with the laws of 
+                Mexico, without regard to its conflict of law provisions.
+            </p>
+
+            <h3>Dispute Resolution</h3>
+            <p>
+                Any disputes arising from these Terms or the Service shall first be attempted 
+                to be resolved through good faith negotiation. If negotiation fails, disputes 
+                shall be resolved through binding arbitration or in the courts of Mexico.
+            </p>
+
+            <h3>Severability</h3>
+            <p>
+                If any provision of these Terms is found to be unenforceable, the remaining 
+                provisions will continue in full force and effect.
+            </p>
+
+            <h3>Entire Agreement</h3>
+            <p>
+                These Terms, together with our Privacy Policy, constitute the entire agreement 
+                between you and Growesta regarding the Service.
+            </p>
+        </section>
+
+        <div class="contact-box" id="contact">
+            <h3>Contact Information</h3>
+            <p>
+                If you have any questions about these Terms of Service, please contact us:
+            </p>
+            <p>
+                <strong>Email:</strong> <a href="mailto:legal@growesta.com">legal@growesta.com</a><br>
+                <strong>Support:</strong> <a href="mailto:support@growesta.com">support@growesta.com</a><br>
+                <strong>Website:</strong> <a href="https://growesta.com">https://growesta.com</a>
+            </p>
+            <p style="margin-top: 1rem; color: var(--text-muted);">
+                Growesta<br>
+                Mexico
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Growesta. All rights reserved. | <a href="terms.html">Terms of Service</a> | <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+</body>
+</html>
+
